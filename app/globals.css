@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0f0f0f;
+  --foreground: #e5e5e5;
+  --primary: #D4A537;
+  --primary-hover: #E5B838;
+  --secondary: #1a1a1a;
+  --card-bg: #1f1f1f;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Arial', sans-serif;
+}
